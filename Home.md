@@ -19,12 +19,15 @@ localhost:8080/expenses?description=Conta de Luz
 localhost:8080/expenses?size=3&page=6
 
 POST
+
 localhost:8080/categories
+
 {
 	"name": "Food"
 }
 
 localhost:8080/people
+
 {
         "name": null,
         "address": {
@@ -40,6 +43,7 @@ localhost:8080/people
 }
 
 localhost:8080/expenses
+
 {
     "description": "Aulas de Violino",
     "dueDate": "2018-01-27",
@@ -68,14 +72,21 @@ localhost:8080/expenses
 }
 
 PUT
+
 localhost:8080/people/1
+
 localhost:8080/categories/1
+
 localhost:8080/people/1/active
+
 localhost:8080/expenses/1
 
 DELETE
+
 localhost:8080/people/1
+
 localhost:8080/categories/1
+
 localhost:8080/expenses/1
 
 
