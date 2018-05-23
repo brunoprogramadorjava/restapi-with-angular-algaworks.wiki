@@ -1,5 +1,7 @@
 Welcome to the restapi-with-angular-algaworks wiki!
 
+Database MYSQL name=algamoneyapi
+
 GET
 
 localhost:8080/categories
