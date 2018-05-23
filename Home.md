@@ -1,13 +1,21 @@
 Welcome to the restapi-with-angular-algaworks wiki!
 
 GET
+
 localhost:8080/categories
+
 localhost:8080/categories/1
+
 localhost:8080/people
+
 localhost:8080/people/1
+
 localhost:8080/expenses
+
 localhost:8080/expenses/16
+
 localhost:8080/expenses?description=Conta de Luz
+
 localhost:8080/expenses?size=3&page=6
 
 POST
